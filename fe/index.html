@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Payslip Generator</title>
+  <link rel="stylesheet" href="styles.css?v=27" />
+</head>
+<body>
+  <main class="card">
+    <h1>Payslip Generator</h1>
+
+    <form id="auth-form" class="auth">
+      <label for="password">Password</label>
+      <input type="password" id="password" autocomplete="current-password" required autofocus />
+      <button type="submit">Unlock</button>
+      <p id="auth-error" class="error" hidden>Wrong password.</p>
+    </form>
+
+    <div id="app" hidden>
+      <nav class="tabs">
+        <button type="button" class="tab active" data-tab="credit">Credit approval</button>
+        <button type="button" class="tab" data-tab="insurance">Insurance</button>
+      </nav>
+
+      <section id="tab-credit" class="tab-panel">
+      <div class="fields">
+        <div class="field">
+          <label for="person">Person</label>
+          <select id="person"></select>
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <select id="company"></select>
+        </div>
+        <div class="field">
+          <label for="salary">Salary (k£)</label>
+          <input type="number" id="salary" min="1" step="0.5" value="135" required />
+        </div>
+        <div class="field">
+          <label for="eur-balance">EUR balance (k€)</label>
+          <input type="number" id="eur-balance" min="0" step="0.5" value="250" />
+        </div>
+      </div>
+
+      <div class="period">
+        <label>Period</label>
+        <div class="segmented">
+          <label><input type="radio" name="months" value="3" checked /><span>3 months</span></label>
+          <label><input type="radio" name="months" value="6" /><span>6 months</span></label>
+        </div>
+      </div>
+
+      <table id="preview">
+        <thead>
+          <tr><th>Month</th><th>Period</th><th>Gross</th><th>Tax</th><th>NI</th><th>Net</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div class="actions">
+        <button id="download" type="button">Payslips</button>
+        <button id="download-p60" type="button">P60</button>
+        <button id="download-p60-prev" type="button">P60 prev. year</button>
+        <button id="download-statement" type="button">GBP statement</button>
+        <button id="download-eur-statement" type="button">EUR statement</button>
+        <button id="download-contract" type="button">Contract</button>
+        <button id="download-letter" type="button">Employment Letter</button>
+        <button id="download-report" type="button">Credit Report</button>
+      </div>
+      </section>
+
+      <section id="tab-insurance" class="tab-panel" hidden>
+        <div class="fields">
+          <div class="field">
+            <label for="ins-bank">Bank (beneficiary)</label>
+            <select id="ins-bank"></select>
+          </div>
+          <div class="field">
+            <label for="ins-address">Property address</label>
+            <input type="text" id="ins-address" />
+          </div>
+          <div class="field">
+            <label for="ins-postcode">Postcode / city</label>
+            <input type="text" id="ins-postcode" />
+          </div>
+          <div class="field">
+            <label for="ins-start">Data de início (ambos)</label>
+            <input type="date" id="ins-start" />
+          </div>
+          <div class="field">
+            <label for="ins-mr-capital">Multirriscos · capital imóvel (€)</label>
+            <input type="number" id="ins-mr-capital" min="0" step="100" value="357400" />
+          </div>
+          <div class="field">
+            <label for="ins-mr-premium">Multirriscos · prémio anual (€)</label>
+            <input type="number" id="ins-mr-premium" min="0" step="0.01" value="248.50" />
+          </div>
+          <div class="field">
+            <label for="ins-area">Área bruta privativa (m²)</label>
+            <input type="number" id="ins-area" min="0" step="0.01" value="322.94" />
+          </div>
+          <div class="field">
+            <label for="ins-baths">Casas de banho</label>
+            <input type="number" id="ins-baths" min="0" step="1" value="3" />
+          </div>
+        </div>
+
+        <div class="fields">
+          <div class="field">
+            <label for="ins-vida-capital">Vida · capital (€)</label>
+            <input type="number" id="ins-vida-capital" min="0" step="100" value="755200" />
+          </div>
+          <div class="field">
+            <label for="ins-vida-premium">Vida · prémio mensal (€)</label>
+            <input type="number" id="ins-vida-premium" min="0" step="0.01" value="95.20" />
+          </div>
+          <div class="field">
+            <label for="ins-vida-years">Vida · duração (anos)</label>
+            <input type="number" id="ins-vida-years" min="1" step="1" value="35" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="download-multirriscos" type="button">Multirriscos</button>
+          <button id="download-vida" type="button">Vida</button>
+        </div>
+      </section>
+      <p class="build">build v28</p>
+    </div>
+  </main>
+
+  <script src="pdf-lib.min.js"></script>
+  <script src="fontkit.umd.min.js"></script>
+  <script src="jszip.min.js?v=28"></script>
+  <script src="template.js?v=28"></script>
+  <script src="generator.js?v=28"></script>
+  <script src="p60.js?v=28"></script>
+  <script src="statement.js?v=28"></script>
+  <script src="eur-statement.js?v=28"></script>
+  <script src="contract-transak.js?v=28"></script>
+  <script src="contract.js?v=28"></script>
+  <script src="letter.js?v=28"></script>
+  <script src="experian_slots.js?v=28"></script>
+  <script src="report.js?v=28"></script>
+  <script src="insurance.js?v=40"></script>
+  <script src="app.js?v=32"></script>
+</body>
+</html>

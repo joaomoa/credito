@@ -1,0 +1,630 @@
+=== fonts (page 1) ===
+(4, 'ttf', 'Type0', 'AAAAAA+Roboto-Light', 'F4', 'Identity-H')
+(5, 'ttf', 'Type0', 'BAAAAA+Roboto-Medium', 'F5', 'Identity-H')
+(6, 'ttf', 'Type0', 'CAAAAA+Roboto-Regular', 'F6', 'Identity-H')
+(7, 'ttf', 'Type0', 'DAAAAA+Roboto-Bold', 'F7', 'Identity-H')
+
+=== full text, all pages ===
+--- page 1 ---
+Your Experian Credit Report (printable version)
+Application Details
+These are the details you gave us when you asked for your report. We have used this information to produce your report.
+MR JOAO ALVES
+Date of Birth: 04/04/1989
+Present Address: Edward Court,á 11,á Eden Road,á SEVENOAKS,á TN14 5GN
+Other Addresses: 303,á Faraday Lodge,á Renaissance Walk,á London,á SE10 0QL
+Electoral Roll Information
+This shows the dates that your name was registered on the electoral roll and the addresses you were recorded at.
+Present Address
+E1
+JOAO ALVES, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN145GN
+Supplied by: SEVENOAKS DISTRICT COUNCIL
+JOAO ALVES From 04/2018 to 09/2021
+Other Address/es
+E2
+JOAO ALVES, FLAT 303, FARADAY LODGE, RENAISSANCE WALK, LONDON, SE100QL
+Supplied by: LONDON BOROUGH OF GREENWICH
+JOAO ALVES From 12/2017 to 04/2018
+Aliases
+Aliases are created when lenders tell us of other names you have been known by or when you tell us of other names you have used. Your credit report will
+include information recorded in these other names at the addresses you gave us when you applied for your report.
+L4
+MR JOAO MIGUEL ALVES, 11, EDWARD COURT, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Also known as: JOAO MIGUEL ALVES
+Confirmed By:
+NATIONAL WESTMINSTER BANK
+Confirmed Date: 11/10/2019
+NATIONAL WESTMINSTER BANK
+L5
+MR JOAO MIGUEL ALVES, 11, EDWARD COURT, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Also known as: JOAO MIGUEL ALVES
+Confirmed By:
+NATIONAL WESTMINSTER BANK
+Confirmed Date: 25/01/2019
+NATIONAL WESTMINSTER BANK
+L6
+MR JOAO MIGUEL ALVES, 11, EDWARD COURT, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Also known as: JOAO MIGUEL ALVES
+Confirmed By:
+NATIONAL WESTMINSTER BANK
+Confirmed Date: 24/01/2019
+NATIONAL WESTMINSTER BANK
+Report Generated On: 27/05/2026
+Page 1 of 6
+
+--- page 2 ---
+Financial Associations
+Financial associations show details of anyone you are financially connected to. Financial connections can be created by joint accounts, joint applications,
+joint court judgments, or from information you have given to us. For further information please see our important advice section at the end of your report.
+When you apply for credit a lender may take into account financial information about people you are financially connected to.
+L1
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROADDUNTON GREEN, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Type of Association: JOINT ACCOUNT
+Associated with: SOFIA NEVES
+Date of Birth:
+15/06/1990
+Confirmed by:
+NATWEST MORTGAGES
+Confirmed Date: 07/01/2018
+L2
+MR JOAO DE OLIVEIRA ALVES, 11, EDWARD COURT, EDEN ROAD, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Type of Association: JOINT ACCOUNT
+Associated with: MISS SOFIA SOARES NEVES
+Date of Birth:
+15/06/1990
+Confirmed by:
+HSBC BRANCH BANKING
+Confirmed Date: 07/01/2018
+L3
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROADDUNTON GREEN, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Type of Association: JOINT ACCOUNT
+Associated with: MISS SOFIA NEVES
+Date of Birth:
+15/06/1990
+Confirmed by:
+BARCLAYS BANK PLC
+Confirmed Date: 12/04/2020
+L7
+MR JOAO DE OLIVEIRA ALVES, 303, FARADAY LODGE, RENAISSANCE WALK, LONDON SE10, SE100QL
+Date of Birth: 04/04/1989
+Type of Association:
+Associated with: MISS SOFIA SOARES NEVES
+Date of Birth:
+15/06/1990
+Confirmed by:
+HSBC
+Confirmed Date: 01/03/2017
+L8
+MR JOAO DE OLIVEIRA ALVES, 303, FARADAY LODGE, RENAISSANCE WALK, LONDON SE10, SE100QL
+Date of Birth: 04/04/1989
+Type of Association: JOINT ACCOUNT
+Associated with: MISS SOFIA SOARES NEVES
+Date of Birth:
+15/06/1990
+Confirmed by:
+HSBC BRANCH BANKING
+Confirmed Date: 02/04/2017
+Public Record Information
+This section of your report includes any court judgments, debt relief orders, bankruptcies, individual voluntary arrangements or other similar public records.
+J1
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Information Type: SATISFIED JUDGMENT
+Court Name:
+CIVIL NATIONAL BUSINESS CENTRE
+Date:
+20/05/2022
+Satisfied Date: 02/09/2022
+Amount:
+ú1575
+Case Number: J0AR46H7
+Source:
+REGISTRY TRUST LTD
+Satisfied judgments are automatically removed from your report after six years.
+Report Generated On: 27/05/2026
+Page 2 of 6
+
+--- page 3 ---
+Credit Account Information
+Credit account information shows details of your credit agreements with lenders. If you have any queries about this credit account information and would
+like to contact the lender yourself, there is a list of useful addresses contained within your report.
+C1
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROAD*DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Company:
+TESCO BANK
+Account Type: LOAN
+Started:
+29/09/2020
+Current Balance: SETTLED
+Payment Terms:
+ú341 x 87 months
+Settlement Date: 16/11/2022
+Updated To: 04/12/2022
+Account Status Details: (1 - 12 months)
+Status Code: [0]
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú21470
+ú21470
+ú21811
+ú22151
+ú22492
+ú22833
+ú23174
+ú23515
+ú24196
+ú24196
+ú24537
+Account Status Details: (13 - 24 months)
+Status Code: 0
+1
+0
+0
+0
+1
+0
+0
+0
+0
+0
+U
+Balance:
+ú24878
+ú25559
+ú25559
+ú25900
+ú26241
+ú26922
+ú26922
+ú27263
+ú27604
+ú27945
+ú28286
+ú28626
+Account Status Codes (25+ months)
+25 - 27 months:
+UUU
+C2
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROAD*DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Company:
+BARCLAYS BANK PLC
+Account Type: MORTGAGE
+Started:
+06/03/2020
+Current Balance: SETTLED
+Payment Terms:
+ú1815 x 396 months
+Settlement Date: 28/06/2024
+Updated To: 30/06/2024
+Account Status Details: (1 - 12 months)
+Status Code: [0]
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú294541
+ú294825
+ú295109
+ú295441
+ú295820
+ú296049
+ú296373
+ú296694
+ú296960
+ú297278
+ú297560
+Account Status Details: (13 - 24 months)
+Status Code: 0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú297874
+ú298229
+ú298517
+ú298830
+ú301521
+ú304653
+ú305076
+ú305498
+ú306011
+ú306546
+ú307100
+ú307666
+Account Status Codes (25+ months)
+25 - 36 months:
+000 000 000 000
+37 - 48 months:
+000 000 000 000
+49 - 52 months:
+000 0
+C3
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROAD*DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Company:
+BRITISH GAS TRADING
+Account Type: GAS
+Started:
+08/02/2022
+Current Balance: SETTLED
+Settlement Date: 13/08/2022
+Updated To: 14/08/2022
+Account Status Details: (1 - 12 months)
+Status Code: [U]
+U
+U
+U
+U
+U
+Balance:
+ú0
+ú58
+ú58
+ú0
+ú0
+ú0
+C4
+MR JOAO ALVES, FLAT 11, EDWARD COURT, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Company:
+EE
+Account Type: COMMUNICATIONS
+Started:
+18/10/2019
+Current Balance: SETTLED
+Settlement Date: 24/08/2021
+Updated To: 19/12/2021
+Account Status Details: (1 - 12 months)
+Status Code: [0]
+U
+U
+U
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú0
+ú0
+ú-12
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+Account Status Details: (13 - 24 months)
+Status Code: 0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+Account Status Codes (25+ months)
+25 - 26 months:
+00
+Report Generated On: 27/05/2026
+Page 3 of 6
+
+--- page 4 ---
+Credit Account Information (continued)
+C5
+MR JOAO ALVES, 11, EDWARD COURT, EDEN ROAD*DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Company:
+SAINSBURYS BANK
+Account Type: LOAN
+Started:
+16/04/2021
+Current Balance: SETTLED
+Payment Terms:
+ú486 x 60 months
+Settlement Date: 09/11/2022
+Updated To: 04/12/2022
+Account Status Details: (1 - 12 months)
+Status Code: [0]
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú18794
+ú18696
+ú19083
+ú19467
+ú19850
+ú20230
+ú20609
+ú20985
+ú21360
+ú21733
+ú22103
+Account Status Details: (13 - 24 months)
+Status Code: 0
+0
+0
+0
+0
+0
+U
+U
+Balance:
+ú22472
+ú22839
+ú23690
+ú23566
+ú23928
+ú24287
+ú24644
+ú25000
+C6
+MR JOAO ALVES, 303, FARADAY LODGE, RENAISSANCE W, LONDON, SE10 0QL
+Date of Birth: 04/04/1989
+Company:
+HUTCHISON 3G UK LTD
+Account Type: COMMUNICATIONS
+Started:
+01/03/2017
+Current Balance: SETTLED
+Settlement Date: 15/08/2021
+Updated To: 12/09/2021
+Account Status Details: (1 - 12 months)
+Status Code: [0]
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+Account Status Details: (13 - 24 months)
+Status Code: 0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Balance:
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+ú0
+Account Status Codes (25+ months)
+25 - 36 months:
+000 000 000 000
+37 - 48 months:
+000 000 000 000
+49 - 54 months:
+000 000
+Rental Information
+Rental information shows details of your rental agreements with housing providers.
+No data is present for this section of your report.
+Previous Searches
+Previous searches show the names of organisations that have seen or used some or all of the information recorded on your credit report within the past 12
+months. Searches of your credit report should all have been made with your consent. Most will relate to credit applications you have made but some may
+be routine checks by your lenders on accounts you already have. Quotation searches (including those made via price comparison websites), unrecorded
+enquiries, identity verification checks and credit report applications are shown your copy of your report but are not seen by lenders and are not taken into
+account when making credit decisions.
+P1
+JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Searched by: EXPERIAN CONSUMER SERVICES
+Searched on:
+12/10/2025
+Application Type: CREDIT REPORT
+This information was provided to us by you when you applied for your Experian credit report online.
+P2
+JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Searched by: EXPERIAN CONSUMER SERVICES
+Searched on:
+07/09/2025
+Application Type: CREDIT REPORT
+This information was provided to us by you when you applied for your Experian credit report online.
+Report Generated On: 27/05/2026
+Page 4 of 6
+
+--- page 5 ---
+Previous Searches (continued)
+P3
+JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Searched by: EXPERIAN CONSUMER SERVICES
+Searched on:
+02/08/2025
+Application Type: CREDIT REPORT
+This information was provided to us by you when you applied for your Experian credit report online.
+P4
+JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN145GN
+Date of Birth: 04/04/1989
+Searched by: EXPERIAN CONSUMER SERVICES
+Searched on:
+26/06/2025
+Application Type: CREDIT REPORT
+This information was provided to us by you when you applied for your Experian credit report online.
+P5
+MX JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Date of Birth: 04/04/1989
+Searched by: REVOLUT
+Searched on:
+26/11/2025
+Application Type: IDENTIFICATION û GENERIC CHECK
+Financial Associate Searches
+Financial associate searches show when your credit report information has been seen because someone you are financially connected to has made an
+application for credit or an unrecorded enquiry search has been carried out on the person you are associated with. This information is recorded for you on
+your copy of your credit report only. It will not be seen by lenders.
+No data is present for this section of your report.
+Linked Addresses
+Linked addresses are created by lenders when you move or when you tell us your previous addresses. This information shows addresses that you have
+been connected with.
+B1
+MR JOAO DE ALVES, FLAT 303, FARADAY LODGE, RENAISSANCE WALK, LONDON, SE10 0QL
+Linked to: EDWARD COURT, 11, EDEN ROAD, SEVENOAKS, TN14 5GN
+Source:
+NATIONAL WESTMINSTER PLC
+Date of Information: 27/11/2018
+B2
+MR JOAO ALVES, APARTMENT, NASH HOUSE, OLD OAK LANE, LONDON, NW10 6DG
+Linked to: EDWARD COURT, 11, EDEN ROAD, SEVENOAKS, TN14 5GN
+Source:
+HSBC
+Date of Information: 22/08/2020
+B3
+MR JOAO DE ALVES, 11, EDWARD COURT, EDEN ROAD*DUNTON GREEN, SEVENOAKS, TN14 5GN
+Linked from: 303, FARADAY LODGE, RENAISSANCE WALK, LONDON, SE10 0QL
+Source:
+NATIONAL WESTMINSTER PLC
+Date of Information: 27/11/2018
+B4
+JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Linked from: 303, FARADAY LODGE, RENAISSANCE WALK, LONDON, SE10 0QL
+Source:
+EXPERIAN CONSUMER SERVICES
+Date of Information: 24/01/2019
+B5
+MR JOAO ALVES, EDWARD COURT, 11, EDEN ROAD, DUNTON GREEN, DUNTON GREEN, TN14 5GN
+Linked from: 303, FARADAY LODGE, RENAISSANCE WALK, LONDON, SE10 0QL
+Source:
+EXPERIAN COMPARISON (SOFT SEARCH)
+Date of Information: 06/07/2020
+Report Generated On: 27/05/2026
+Page 5 of 6
+
+--- page 6 ---
+Linked Addresses (continued)
+B6
+MR JOAO ALVES, 11 EDWARD COURT, EDEN ROAD, DUNTON GREEN, SEVENOAKS, TN14 5GN
+Linked from: 303, FARADAY LODGE, RENAISSANCE WALK, LONDON, SE10 0QL
+Source:
+TESCO PERSONAL FINANCE PLC
+Date of Information: 27/09/2020
+CIFAS - The UK's Fraud Prevention Service
+CIFAS aims to detect and prevent fraud and so protect innocent people whose names, addresses and other personal details are used fraudulently by others
+in order to get credit, insurance or other products. If you see a CIFAS entry on your credit report, this will be for one of three reasons: (1) because you have
+taken out CIFAS Protective Registration; or (2) an organisation has done so on your behalf, perhaps because they have lost data on a laptop, for example; or
+(3) If a CIFAS Member organisation has put the entry on your report because you have been a victim of impersonation. Organisations who are Members of
+CIFAS examine credit (and similar) applications very carefully and may contact you to make sure that you have applied for the credit yourself, and that you
+are not being impersonated by a fraudster. If there is a CIFAS entry recorded in your name, and you require further information, you should contact the
+CIFAS Member organisation at the address provided against the entry.
+No data is present for this section of your report.
+NOTICE OF CORRECTION
+No data is present for this section of your report.
+Open Banking information
+You can choose to connect accounts through Open Banking to your Experian account. When you apply for credit, a lender may take into account the
+'contributed information' shared with us or a summary of it. If you have connected any accounts you can find more information about your contributed
+information, including how to manage your permissions, in your Experian account (www.experian.co.uk). Where only a summary of your data is shown in
+your account you can see all data shared with us by submitting a Data Subject Access Request (www.experian.co.uk/consumer/data-access).
+Useful Addresses
+The following addresses will help you to contact lenders or other organisations if you want to ask them about information on your report.
+CIVIL NATIONAL BUSINESS CENTRE: ST KATHARINE'S HOUSE, 21-27 ST KATHARINE'S STREET, NORTHAMPTON NN1 2LH DX: 702885
+NORTHAMPTON 7
+TESCO BANK: BROADWAY ONE, 199, RENFIELD STREET, GLASGOW, G2 3AX
+BARCLAYS BANK PLC: DATA EXCEPTIONS TEAM, PO BOX 4313, MANCHESTERM61 0AR
+BRITISH GAS TRADING: CAIS AMENDMENTS, BRITISH GAS, HOUSESTEADS, OFF STOCKPORT ROAD, HATTERSLEY SK14 3QU
+EE: EE CREDIT REFERRALS, 6 CAMBERWELL WAY, DOXFORD PARK, SUNDERLAND, SR3 3XN
+SAINSBURYS BANK: DUNDAS HOUSE, VIKING WAY, ROSYTH EUROPARC, ROSYTH, KY112UU
+HUTCHISON 3G UK LTD: THE APPEALS OFFICER, CREDIT REFERRALS, THREE, 123, ST VINCENT STREET, GLASGOW, G2 5EA
+End of Report
+Report Generated On: 27/05/2026
+Page 6 of 6
+
